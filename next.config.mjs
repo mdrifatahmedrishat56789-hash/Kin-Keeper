@@ -15,6 +15,18 @@ const nextConfig = {
       },
     },
   },
+  // https://i.pravatar.cc/150?img=13
+   images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'i.pravatar.cc',
+        port: '',
+        pathname: '**',
+       
+      },
+    ],
+  }
 };
 
 export default nextConfig;

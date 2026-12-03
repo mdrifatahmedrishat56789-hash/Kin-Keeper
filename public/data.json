@@ -95,5 +95,53 @@
     "bio": "We love photography, coffee, and exploring new places.",
     "goal": 7,
     "next_due_date": "2026-12-09"
+  },
+  {
+    "id": 9,
+    "name": "Daniel Wilson",
+    "picture": "https://i.pravatar.cc/150?img=11",
+    "email": "daniel@example.com",
+    "days_since_contact": 16,
+    "status": "overdue",
+    "tags": ["university", "classmate"],
+    "bio": "A university friend who loves coding and gaming.",
+    "goal": 14,
+    "next_due_date": "2026-12-11"
+  },
+  {
+    "id": 10,
+    "name": "Ava Martinez",
+    "picture": "https://i.pravatar.cc/150?img=49",
+    "email": "ava@example.com",
+    "days_since_contact": 4,
+    "status": "on-track",
+    "tags": ["family", "cousin"],
+    "bio": "My cousin who enjoys cooking and traveling.",
+    "goal": 7,
+    "next_due_date": "2026-12-12"
+  },
+  {
+    "id": 11,
+    "name": "Christopher Lee",
+    "picture": "https://i.pravatar.cc/150?img=17",
+    "email": "christopher@example.com",
+    "days_since_contact": 22,
+    "status": "overdue",
+    "tags": ["office", "colleague"],
+    "bio": "A helpful colleague who enjoys technology and sports.",
+    "goal": 14,
+    "next_due_date": "2026-12-13"
+  },
+  {
+    "id": 12,
+    "name": "Mia Anderson",
+    "picture": "https://i.pravatar.cc/150?img=50",
+    "email": "mia@example.com",
+    "days_since_contact": 6,
+    "status": "on-track",
+    "tags": ["college", "close friend"],
+    "bio": "My close college friend who loves music and photography.",
+    "goal": 10,
+    "next_due_date": "2026-12-14"
   }
 ]

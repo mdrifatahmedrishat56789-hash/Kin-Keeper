@@ -1,34 +1,56 @@
-"use client"
-import Link from "next/link"
-import { usePathname } from "next/navigation"
-import { IoHome } from "react-icons/io5"
-import { RiRestTimeLine, RiTimeLine } from "react-icons/ri"
-import { TfiStatsUp } from "react-icons/tfi"
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Suspense } from "react";
+
+import { IoHome } from "react-icons/io5";
+import { RiTimeLine } from "react-icons/ri";
+import { TfiStatsUp } from "react-icons/tfi";
+
+const NavberContent = () => {
+  const pathname = usePathname();
+
+  return (
+    <div className="navbar bg-base-100 shadow-sm">
+      <div className="navbar-start">
+        <Link href="/" className="font-bold text-[#244d3f] text-xl">
+          KeenKeeper
+        </Link>
+      </div>
+
+      <div className="navbar-end gap-2.5">
+        <Link
+          href="/"
+          className={`${pathname === "/" ? "bg-[#244d3f] text-white" : ""} btn`}
+        >
+          <IoHome /> Home
+        </Link>
+
+        <Link
+          href="/timeline"
+          className={`${pathname === "/timeline" ? "bg-[#244d3f] text-white" : ""} btn`}
+        >
+          <RiTimeLine /> Timeline
+        </Link>
+
+        <Link
+          href="/stats"
+          className={`${pathname === "/stats" ? "bg-[#244d3f] text-white" : ""} btn`}
+        >
+          <TfiStatsUp /> Stats
+        </Link>
+      </div>
+    </div>
+  );
+};
 
 const Navber = () => {
-    const pathname = usePathname()
   return (
-    <div>
-        <div className="navbar bg-base-100 shadow-sm">
-  <div className="navbar-start">
-    
-    <a className="btn btn-ghost text-xl">daisyUI</a>
-  </div>
-  
-  <div className="navbar-end gap-2.5">
+    <Suspense fallback={<div className="navbar bg-base-100 shadow-sm">Loading...</div>}>
+      <NavberContent />
+    </Suspense>
+  );
+};
 
-   <Link href="/" className={` ${pathname=== '/' ? "bg-[#244d3f] text-white": ""} btn`}><IoHome></IoHome> Home</Link>
-
-   <Link href="/timeline" className={` ${pathname=== '/timeline' ? "bg-[#244d3f] text-white": ""} btn`}><RiTimeLine></RiTimeLine> Timeline</Link>
-
-    
-     <Link href="/stats" className={` ${pathname=== '/stats' ? "bg-[#244d3f] text-white": ""} btn`}><TfiStatsUp></TfiStatsUp> Stats</Link>
-
-
-  </div>
-</div>
-    </div>
-  )
-}
-
-export default Navber
+export default Navber;

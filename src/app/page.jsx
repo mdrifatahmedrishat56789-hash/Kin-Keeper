@@ -1,12 +1,31 @@
 import AddFriend from "@/Componenets/AddFriend/AddFriend";
+import Card from "@/Componenets/Card/Card";
+import { Suspense } from "react";
 
 
-export default function Home() {
+const Home = async()=> {
+  'use cache'
+  const res = await fetch("http://localhost:3000/data.json")
+  const friends = await res.json()
+  console.log(friends)
 
   return (
     <div className="">
       <AddFriend></AddFriend>
+
+      <div>
+        <h2 className="text-2xl font-bold">Your Friend</h2>
+      </div>
+
+      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-2 ">
+        {
+          friends.map((friend,index)=> <Card friend={friend} key={index}></Card>)
+        }
+      </div>
+
+      
       
     </div>
   );
 }
+export default Home

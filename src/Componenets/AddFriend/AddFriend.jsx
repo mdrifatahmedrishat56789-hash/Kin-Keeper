@@ -4,7 +4,7 @@ const AddFriend = () => {
 
   return (
     <div>
-            <div className="min-h-screen bg-base-100 px-4 py-10">
+            <div className=" bg-base-100 px-4 py-10">
 
       
       <div className="text-center max-w-xl mx-auto mb-8">
