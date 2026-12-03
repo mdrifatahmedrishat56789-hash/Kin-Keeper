@@ -1,7 +1,16 @@
-import React, { Suspense } from 'react'
+
+
+import UserDetails from '@/Componenets/UserDetails/UserDetails';
+
+
+export const metadata = {
+  title: 'Friend Info',
+  description: '...',
+}
+
 
 const FriendDetails = async({params}) => {
-  'use cache'
+  
     const {userID} = await params
     const res = await fetch("http://localhost:3000/data.json")
       
@@ -9,15 +18,14 @@ const FriendDetails = async({params}) => {
     const friend = friends.find(
         (friend) => friend.id === Number(userID)
     )
-      const {status,days_since_contact,email,picture,name,tags}= friend
+      
+
+      
 
   return (
-   <Suspense fallback={<span className="loading loading-spinner text-info"></span>
-}>
-     <div>
-      <h2>{name}</h2>
+    <div>
+       <UserDetails friend= {friend}></UserDetails>
     </div>
-   </Suspense>
   )
 }
 

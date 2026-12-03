@@ -17,7 +17,7 @@ const Card = ({friend}) => {
   
 
   return (
-    <Link href={`/${id}`}>
+    <Link href={`./${id}`}>
       <div className="card bg-base-100 shadow-sm">
         
   <figure className="px-10 pt-10">
