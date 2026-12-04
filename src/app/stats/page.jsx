@@ -9,7 +9,6 @@ export const metadata = {
 const Stats = () => {
   return (
     <div>
-      <PiCharts></PiCharts>
     </div>
   )
 }

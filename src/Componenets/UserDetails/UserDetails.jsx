@@ -10,9 +10,10 @@ import { MdOutlineTextsms } from 'react-icons/md'
 import { PiBellSimpleZBold } from 'react-icons/pi'
 import { toast } from 'react-toastify'
 import Link from 'next/link';
+import Button from '../Button/Button';
 
 const UserDetails = ({friend}) => {
-    const {status,days_since_contact,picture,name,tags,email,bio}= friend
+    const {id,status,days_since_contact,picture,name,tags,email,bio}= friend
     const StatusStyle = ()=>{
     if(status=== "overdue"){
       return "bg-red-200 text-red-600"
@@ -142,19 +143,9 @@ const UserDetails = ({friend}) => {
               Quick Check-ins
             </h4>
 
-            <div className="grid grid-cols-3 gap-2">
+            <div>
 
-             <button onClick={handleCall} className="btn ">
-              <BiSolidPhoneCall/>
-                Call</button>
-
-              <button onClick={handletext} className="btn ">
-              <MdOutlineTextsms />
-                Text</button>
-
-             <button onClick={handlevideo} className="btn ">
-              <FaVideo  />
-                Video</button>
+             <Button friend={friend} key={id}></Button>
 
             </div>
           </div>
