@@ -9,6 +9,7 @@ import { FiEdit2 } from 'react-icons/fi'
 import { MdOutlineTextsms } from 'react-icons/md'
 import { PiBellSimpleZBold } from 'react-icons/pi'
 import { toast } from 'react-toastify'
+import Link from 'next/link';
 
 const UserDetails = ({friend}) => {
     const {status,days_since_contact,picture,name,tags,email,bio}= friend
