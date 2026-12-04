@@ -1,4 +1,4 @@
-import PiCharts from '@/Componenets/PiChart/PiCharts'
+import FriendshipAnalytics from '@/Componenets/PiChart/FriendshipAnalytics'
 import React from 'react'
 
 export const metadata = {
@@ -9,6 +9,7 @@ export const metadata = {
 const Stats = () => {
   return (
     <div>
+      <FriendshipAnalytics></FriendshipAnalytics>
     </div>
   )
 }
