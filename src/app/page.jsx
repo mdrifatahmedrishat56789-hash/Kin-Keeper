@@ -1,24 +1,25 @@
 import AddFriend from "@/Componenets/AddFriend/AddFriend";
 import Card from "@/Componenets/Card/Card";
-import { Suspense } from "react";
-
-
 
 export const metadata = {
-  title: 'Home',
-  description: '...',
-}
+  title: "Home",
+  description: "...",
+};
 
-const baseUrl =process.env.NEXT_PUBLIC_BASE_URL ||
-'http://localhost:3000'
-    
+
+const Home = async () => {
+  const baseUrl =
+    process.env.NEXT_PUBLIC_BASE_URL ||
+    (process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000");
 
   const res = await fetch(`${baseUrl}/data.json`, {
     cache: "no-store",
   });
-  const friends = await res.json()
-  console.log(friends)
 
+  const friends = res.ok ? await res.json() : [];
+  console.log(friends);
 
   return (
     <div className="">
@@ -29,14 +30,12 @@ const baseUrl =process.env.NEXT_PUBLIC_BASE_URL ||
       </div>
 
       <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 ">
-        {
-          friends.map((friend,index)=> <Card friend={friend} key={index}></Card>)
-        }
+        {friends.map((friend, index) => (
+          <Card friend={friend} key={index}></Card>
+        ))}
       </div>
-
-      
-      
     </div>
   );
+};
 
-export default Home
+export default Home;
