@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useContext, useState } from 'react'
-import { TimelineContext } from '@/context/TimelineProvider '
+import { TimelineContext } from '@/context/TimelineProvider'
 import Image from 'next/image'
 import { FiPhoneCall } from 'react-icons/fi'
 import { IoMdVideocam } from 'react-icons/io'

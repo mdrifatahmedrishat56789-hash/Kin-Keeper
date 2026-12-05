@@ -1,4 +1,4 @@
-import { TimelineContext } from '@/context/TimelineProvider '
+import { TimelineContext } from '@/context/TimelineProvider'
 import React, { useContext } from 'react'
 import { MdOutlineTextsms } from 'react-icons/md'
 import { toast } from 'react-toastify'

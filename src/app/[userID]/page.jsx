@@ -12,7 +12,7 @@ export const metadata = {
 const FriendDetails = async({params}) => {
   
     const {userID} = await params
-    const res = await fetch("https://keen-keeper-26vcn9grf-rifat-4201.vercel.app/data.json"
+    const res = await fetch("http://localhost:3000/data.json"
 )
       
     const friends = await res.json()

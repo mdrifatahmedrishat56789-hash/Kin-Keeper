@@ -3,7 +3,7 @@ import React, { createContext, useState } from 'react'
 
 export const TimelineContext = createContext()
 
-const TimelineProvider  = ({children}) => {
+const TimelineProvider = ({children}) => {
     const [timelineFriend, setTimeLineFriend] = useState([])
     const data ={
         timelineFriend, 
@@ -17,4 +17,4 @@ const TimelineProvider  = ({children}) => {
   )
 }
 
-export default TimelineProvider 
+export default TimelineProvider

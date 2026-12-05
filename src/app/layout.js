@@ -4,7 +4,7 @@ import Navber from "@/Componenets/Navber";
 import Footer from "@/Componenets/Footer/Footer";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import TimelineProvider from "@/context/TimelineProvider ";
+import TimelineProvider from "@/context/TimelineProvider";
 import Provider from "./lib/provider";
 
 const geistSans = Geist({
