@@ -11,7 +11,7 @@ export const metadata = {
 
 const Home = async()=> {
   'use cache'
-  const res = await fetch("http://localhost:3000//data.json")
+  const res = await fetch("https://keen-keeper-26vcn9grf-rifat-4201.vercel.app/data.json")
   const friends = await res.json()
   console.log(friends)
 
