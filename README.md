@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Keen Keeper
 
-## Getting Started
+Keen Keeper একটি ওয়েব অ্যাপ্লিকেশন, যেখানে বন্ধুদের তথ্য সংরক্ষণ করা যায় এবং তাদের সাথে যোগাযোগের হিসাব রাখা যায়। এখানে একটি Timeline সেকশন আছে। User Details পেজে Call, Video এবং Text বাটন আছে — যেকোনো একটিতে ক্লিক করলে সেই তথ্য Timeline-এ চলে যায়। এরপর Recharts ব্যবহার করে সেই ডেটা চার্ট আকারে দেখানো হয়, যাতে সহজে বোঝা যায় বন্ধুদের সাথে কতবার কল, ভিডিও কল এবং টেক্সট করা হয়েছে।
 
-First, run the development server:
+## ব্যবহৃত টেকনোলজি
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Next.js
+- React
+- React Router
+- React Toastify
+- Recharts
+- Tailwind CSS
+- DaisyUI
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## প্রজেক্টের ৩টি মূল বৈশিষ্ট্য
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### ১. বন্ধু ব্যবস্থাপনা
+হোমপেজে সব বন্ধুর তালিকা দেখা যায় এবং যেকোনো বন্ধুর বিস্তারিত তথ্য দেখা যায়।
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### ২. Timeline ও যোগাযোগ ট্র্যাকিং
+User Details পেজ থেকে Call, Video বা Text বাটনে ক্লিক করলে সেই কার্যক্রম Timeline-এ সংরক্ষিত হয়, ফলে বন্ধুর সাথে যোগাযোগের সম্পূর্ণ ইতিহাস পাওয়া যায়।
 
-## Learn More
+### ৩. Recharts দিয়ে Friendship Analytics
+Recharts PieChart ব্যবহার করে মোট কল, ভিডিও কল এবং টেক্সট মেসেজের সংখ্যা দেখানো হয়, যা বন্ধুদের সাথে যোগাযোগের একটি পরিষ্কার চিত্র দেয়।
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## লাইভ লিংক
+https://keen-keeper13.netlify.app
