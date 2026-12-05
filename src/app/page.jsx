@@ -9,9 +9,13 @@ export const metadata = {
   description: '...',
 }
 
-const Home = async()=> {
-  'use cache'
-  const res = await fetch("http://localhost:3000/data.json")
+const baseUrl =process.env.NEXT_PUBLIC_BASE_URL ||
+'http://localhost:3000'
+    
+
+  const res = await fetch(`${baseUrl}/data.json`, {
+    cache: "no-store",
+  });
   const friends = await res.json()
   console.log(friends)
 
@@ -34,5 +38,5 @@ const Home = async()=> {
       
     </div>
   );
-}
+
 export default Home
