@@ -5,7 +5,7 @@ import { useContext } from "react";
 import {
   PieChart,
   Pie,
-  
+  Cell,
   ResponsiveContainer,
   Legend,
 } from "recharts";
